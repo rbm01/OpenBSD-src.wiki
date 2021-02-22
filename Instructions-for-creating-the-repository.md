@@ -2,13 +2,13 @@ This document describes the method I used for migrating the OpenBSD CVS src repo
 
 ## COMMON SETUP
 Refs:
-  [OpenBSD - Anonymous CVS](https://www.openbsd.org/anoncvs.html)<br/>
-  [OpenBSD - FAQ - Building the System from Source](https://www.openbsd.org/faq/faq5.html)<br/>
-  [https://github.com/mhagger/cvs2svn](https://github.com/mhagger/cvs2svn)<br/>
-  [https://wiki.php.net/vcs/cvs2svnconversion](https://wiki.php.net/vcs/cvs2svnconversion)<br/>
-  [Discussion - Problem with excluding tags/branches from import](https://users.cvs2svn.tigris.narkive.com/K10b97F4/problem-with-excluding-tags-branches-from-import)<br/>
-  [Migration steps SourceForge CVS to GitHub](https://www.lawinegevaar.nl/firebird/cvs_migration.html)<br/>
-  [A process that I used to migrate a big CVS repository to Git](https://quorten.github.io/quorten-blog1/blog/2019/02/14/cvs-to-git-process)<br/>
+* [OpenBSD - Anonymous CVS](https://www.openbsd.org/anoncvs.html)
+* [OpenBSD - FAQ - Building the System from Source](https://www.openbsd.org/faq/faq5.html)
+* [https://github.com/mhagger/cvs2svn](https://github.com/mhagger/cvs2svn)
+* [https://wiki.php.net/vcs/cvs2svnconversion](https://wiki.php.net/vcs/cvs2svnconversion)
+* [Discussion - Problem with excluding tags/branches from import](https://users.cvs2svn.tigris.narkive.com/K10b97F4/problem-with-excluding-tags-branches-from-import)
+* [Migration steps SourceForge CVS to GitHub](https://www.lawinegevaar.nl/firebird/cvs_migration.html)
+* [A process that I used to migrate a big CVS repository to Git](https://quorten.github.io/quorten-blog1/blog/2019/02/14/cvs-to-git-process)
 
 ### Add some required packages
 ```shell
